@@ -1,0 +1,946 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+/* height: 10000px; */
+}
+.home{
+    background-image: url(../images/artificial-intelligence-ai-research-robot-cyborg-development-future-people-living-digital-data-mining-machine-learning-171270756.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.overlay{
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.5);
+z-index: 2;
+}
+.header{
+    width: 100%;
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.541);
+    top: 0;
+    position: fixed;
+}
+.icon .house{
+    color: #ffffff;
+    font-size: 25px;
+    padding: 13px 10px;
+}
+[type="text"]{
+    border-radius: 13px;
+    border: none;
+    height: 25px;
+    width: 20%;
+    background-color: #ffffff;
+    position: relative;
+    position: absolute;
+    margin-top:16px;
+    margin-left: 10px;
+}
+.icon .search{
+    color: black;
+    position: absolute;
+    top: 21px;
+    margin-left: 14px;
+}
+.header .items ul{
+    list-style-type: none ;
+    float: right;
+    margin-right: 30px;
+    margin-top: -28px;
+}  
+.header .items ul li {
+    display: inline-block;
+    margin-right: 20px;
+    
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.header .items ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 4px;
+    z-index: 50;
+}
+.list{
+    position: relative;
+    display: inline-block;
+}
+.bar1 li{
+    margin-right: 25px;
+    display: inline-block;
+}
+.header .items li a:after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(6, 114, 255);
+    opacity: 0;
+}
+.header .items li a:hover:after {
+    width: 100%;
+    opacity: 0.8;
+    transition: 0.5s;
+}
+.dropdown{
+    position: absolute;
+    width: 150px;
+    height: 120px;
+    padding: 5px;
+    background-color: #fff;
+    text-align: center;
+    top:52px;
+    visibility: hidden;
+    z-index: 10;
+    border: 1px solid rgb(1, 1, 90);
+    border-radius: 8px;
+
+}
+
+.dropdown {
+    display: none;
+}
+
+.list:hover .dropdown {
+    visibility: visible;
+    opacity: 1;
+    display: block; 
+}
+.dropdown li a {
+    color: rgba(2, 84, 192, 0.767) !important ;
+    font-weight: bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: block;
+    font-size: 16PX;
+    padding: 8PX 0PX;
+    text-align: center;
+    
+}
+
+
+.home_content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%) ;
+    text-align: center;
+    color: #ffffff;
+    width: 70%;
+}
+.home-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 52px;
+    text-transform: uppercase;
+}
+.home-p{
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 1.5px;
+    margin-top: 5px;
+}
+.btn{
+    width: 130px;
+    height: 60px;
+    border-radius: 15px;
+    margin-top: 20px;
+    font-size: 18px;
+    text-transform:capitalize ;
+}
+.btn2{
+    background-color: rgb(0, 49, 114);
+    color: #fff;
+}
+.btn1:hover{
+    background-color: #ffffff6b; 
+}
+.btn2:hover{
+    background-color: rgba(0, 49, 114, 0.459);
+}
+.categories-title{
+    text-align: center;
+    color: black;
+    text-transform: capitalize;
+    font-size: 40px;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-top: 60px;
+}
+.line1{
+    width: 150px;
+    height: 5px;
+    background-color: rgba(0, 49, 114, 0.719);
+    margin: auto;
+    margin-top: 20px;
+    border: none;
+}
+.categories-content{
+    overflow: auto;
+    margin-top: 80px;
+     padding: 0px 20;
+}
+.box{
+    width: 25%;
+    height: 240px;
+    border: 1px solid rgb(0, 49, 114);
+    float: left;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+}
+.box1{
+   margin: 0px 7.5% 0px 5%;  
+}
+.box3{
+    margin: 0px 5% 0px 7.5%;
+}
+.box-header{
+    margin-bottom:20px ;
+    z-index: 20;
+}
+.box-icon{
+    font-size: 50px;
+    margin:10px 0px 20px 0px;
+    color:  rgb(0, 49, 114);
+}
+.box-p{
+    text-transform: capitalize;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    color: rgb(95, 95, 95);
+}
+.more{
+    color: rgba(0, 49, 114, 0.788);
+    background-color:transparent;
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    z-index: 1;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.more2{
+    text-decoration: none;
+    color: rgba(0, 49, 114, 0.788);
+}
+.box:after{
+    width: 0;
+    height: 0;
+    left: 0;
+    top: 0;
+    position: absolute;
+    content: "";
+    background-color: rgba(0, 49, 114, 0.171);
+    opacity: 0;
+    z-index: -1;
+}
+.box:hover:after{
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: 0.5s;
+    border-radius: 15px;
+}
+.box:hover .box-p{
+    color: black;
+}
+.box:hover .box-header{
+    color: rgb(255, 255, 255);
+}
+.show{
+    margin-top: 170px;
+    width: 100%;
+    height: 600px;
+    background-color:  rgba(0, 49, 114, 0.445);
+    text-align: center;
+}
+.sec3-h{
+    font-weight: bold;
+    font-size: 30px;
+    padding-top: 40px;
+}
+.pictures{
+   margin-left: 18%;
+   margin-top: 50px;
+}
+.line2{
+    width: 200px;
+    height: 5px;
+    background-color: rgba(255, 255, 255, 0.747);
+    margin: auto;
+    margin-top: 17px;
+    border: none;
+}
+.image-overlay {  
+    position: relative;
+    width: 25%;
+    float: left;
+    margin: 1%;
+    height: 200px;  
+}
+.image-overlay1{
+    background-image: url(../images/1_xTPbND9Ezjm3ui9owqIbBw.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image-overlay2{
+    background-image: url(../images/gerard-siderius-YeoSV_3Up-k-unsplash.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image-overlay3{
+    background-image: url(../images/pexels-cottonbro-8721318.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.image-overlay4{
+    background-image: url(../images/rubidium-beach-gakXaqzGad0-unsplash.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image-overlay5{
+    background-image: url(../images/These\ 5\ Fields\ Will\ Be\ The\ First\ Hotbeds\ For\ Artificial\ Intelligence.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image-overlay6{
+    background-image: url(../images/images.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image{
+    height: 200px;
+    width: 100%;
+    margin: 1%;
+}
+.image-icone {
+    position: absolute;
+    line-height: normal;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0 , 0.5);
+    visibility: hidden;
+}
+
+.image-overlay:hover .image-icone {
+    visibility: visible;
+}
+.overlay-header{
+    color: #c5bebe;
+    margin-top: 40px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.overlay-p{
+    color: #fff;
+    margin-top: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+.icon-overlay{
+    color: #bebbbb;
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    font-size:25px;
+    padding-top: 4px;
+    margin-top: 40px;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+.explore{
+    margin-top: 100px;
+    overflow: auto;
+}
+.explore-header{
+    text-transform: capitalize;
+    font-size: 40px;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.line3{
+    width: 220px;
+    height: 5px;
+    background-color: rgba(0, 49, 114, 0.719);
+    margin: auto;
+    margin-top: 20px;
+    border: none;
+}
+.cards{
+    margin-left: 8%;
+    margin-top: 50px;
+}
+.cards-content{
+    height: 190px;
+    width: 25%;
+    margin: 3%;
+    border: 1px solid rgb(0, 49, 114);
+    float: left;
+    border-radius: 10px;
+    overflow: auto;
+    position: relative;
+}
+.explore-icon{
+    font-size: 30px;
+    color:  rgb(0, 49, 114);
+    margin: 20px 10px 0 10px;
+    float: left;
+}
+.card-header{
+    margin-top: 20px;   
+}
+.card-p{
+    color: #a3a1a1;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 22px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.cards-content:after{
+    width: 10%;
+    height: 0;
+    content: "";
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 49, 114, 0.11);
+    position: absolute;
+    opacity: 0;
+}
+.cards-content:hover:after{
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.cards-content:hover .card-p{
+    color: black;
+}
+.cards-content:hover .card-header{
+    color: rgb(0, 49, 114);
+}
+.shape{
+    margin-top: 200px;
+}
+.shape-img{
+    height: 450px;
+    width: 380px;
+    float: right;
+    margin:-65px 120px 20px 10px; 
+}
+.shape-content{
+    margin:150px 10px 10px 80px;   
+}
+.shape-header{
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+}
+.shape-p{
+    color: #7c7a7a;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+.shape-p1{
+    margin: 40px 25px 35px 0px;
+}
+.shape-icon{
+    font-size: 18px;
+    color:  rgb(0, 49, 114);
+}
+.line4{
+    width: 150px;
+    height: 5px;
+    background-color: rgb(2, 59, 134);
+    margin-left: 5px;
+    margin-top: 15px;
+    border: none;
+}
+.parent{
+    overflow: auto;
+    margin: -2px 20% 10px 2px; 
+}
+.circle{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    float: right;
+    margin: 0.75%;  
+}
+.circle3{
+    background-color: rgb(2, 59, 134);
+}
+.circle2,.circle1{
+     background-color: #a3a1a1;
+}
+.circle2:hover{
+    background-color: rgba(2, 59, 134, 0.753);
+}
+.circle1:hover{
+        background-color: rgba(2, 59, 134, 0.76);
+}
+.counters{
+    margin-top: 200px;
+    background-image: url(../images/pexels-tara-winstead-8386440.jpg);
+    width: 100%;
+    height: 400px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    z-index: -2;
+}
+.counters:before {
+    top: 0;
+    left: 0;
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5); 
+    z-index: -1;
+}
+.counters-content{
+    float: left;
+    margin: 6%;
+    color:#fff ;
+    z-index: 30;
+    font-size: 20px;
+    text-align: center;
+    z-index: 3;   
+}
+.counters-parent{
+    overflow: auto;
+    margin-left: 100px;
+    padding-top: 100px;
+}
+.counters-icon{
+    font-size: 40px;
+    color: rgba(109, 171, 252, 0.747);
+    margin-bottom: 20px;
+}
+.AI-table{
+    text-align: center;
+    margin-top: 150px;
+}
+.line5{
+    width: 160px;
+    height: 5px;
+    background-color: rgba(2, 59, 134, 0.692);
+    margin: auto;
+    margin-top: 18px;
+    border: none;
+}
+.table-head{
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+}
+.table{
+    width: 24%;
+    height: 400px;
+    margin: 2%;
+    border: 1px solid rgba(2, 59, 134, 0.836);
+    float: left;
+    border-radius: 15px;
+    position: relative;
+
+    
+}
+.tables{
+    overflow: auto;
+    margin-left: 13%;
+    margin-top: 60px;
+}
+.table-h{
+    color: rgb(2, 55, 124);
+    margin: 20px 0px 30px 0px;
+}
+.table-circle{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid rgba(2, 59, 134, 0.774);
+    margin: auto;
+    padding-top: 15px;
+    margin-bottom: 30px;
+}
+.table-p{
+    font-weight: bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 19px;
+}
+.table-par{
+    font-weight: bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+.table-btn{
+    width: 160px;
+    height: 27px;
+    margin-top: 20px;
+    border-radius: 9px;
+    border: 2px solid rgba(2, 59, 134, 0.829);
+    /* font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+    font-size: 13px;
+    font-weight: bold;
+}
+.table:after{
+    width: 100%;
+    height: 0;
+    top: 0;
+    right: 0;
+    position: absolute;
+    content: "";
+    transition: 0.5s;
+    background-color: rgba(0, 49, 114, 0.151);
+    opacity: 0;
+    z-index: -1;
+}
+.table:hover:after{
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    border-radius: 15px;
+    
+}
+.table:hover .table-circle{
+    border: 2px solid rgb(2, 59, 134);
+
+}
+.developer{
+    background-image: url(../images/download.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+    height: 400px;
+    margin-top: 200px;
+    position: relative;
+    z-index: -2;
+    overflow: auto;
+}
+.developer:before{
+    top: 0;
+    left: 0;
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8); 
+    z-index: -1;
+}
+.first{
+    
+    margin-left:  230px;
+    padding-top: 110px;
+    float: left;
+    overflow: auto;
+}
+.AI_Developer{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    
+}
+.second{
+    margin-right:  270px;
+    padding-top: 110px;
+    float: right;
+    overflow: auto;
+}
+.NLP_Specialist{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;  
+}
+.content1 , .content2{
+    color: #fff;
+    font-family:  'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    float: right;
+    padding-top: 30px;
+    margin-left: 10px; 
+    line-height: normal;
+}
+.NLP_Specialist_p1 , .AI_Developer_p1{
+    color: rgb(68, 145, 245);
+    /* margin-top:12px ; */
+    font-weight: bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+}
+.AI_Developer_header , .NLP_Specialist_header{
+    font-size: 32px;
+    font-weight: bold; 
+}
+.NLP_Specialist_p2 , .AI_Developer_p2{
+    color: #fff;
+    margin-top:16px;
+    font-weight: bold;
+    word-spacing: 1px;
+}
+.team{
+    margin-top: 200px;
+    text-align: center;
+}
+.team_header{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.line6{
+    width: 160px;
+    height: 5px;
+    background-color: rgba(2, 59, 134, 0.692);
+    margin: auto;
+    margin-top: 18px;
+    border: none;  
+}
+.divs{
+    overflow: auto;
+    margin-left: 140px;
+    margin-top: 50px;
+}
+.team-container{
+    float: left;
+    margin: 2%;
+    width: 25%;
+    height: 355px;
+    border-radius: 15px;
+    background-color: rgba(158, 176, 199, 0.548);
+    padding-top: 1.5%; 
+    position: relative;
+}
+.team-container:after{
+    position: absolute;
+    content: "";
+    top:0;
+    left:0;
+    height: 0;
+    width: 100%;
+    background-color: rgba(0, 84, 194, 0.397);
+    opacity: 0;
+    transition: 0.8s;
+}
+.team-container:hover:after{
+    height: 100%;
+    width: 100%;
+    opacity: 0.3;
+    border-radius: 15px;
+    z-index:1;
+}
+.team-container:hover{
+    background-color: #a5c9ff4f;
+}
+.team-img{
+    position: relative;
+    width: 80%;
+    margin: auto; 
+}
+.team-img img{
+    width: 100%;
+    height: 240px; 
+}
+.team_content{
+    color: rgba(0, 60, 138, 0.822);
+    line-height: 45px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+}
+.team-p{
+    color:rgba(75, 75, 75, 0.822);
+}
+.team-container:hover .team-p{
+    color: rgb(0, 67, 129);
+}
+.team-icons{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color:#575757b0 ;
+    visibility: hidden;
+    height: 240px;
+    z-index: 2;
+}
+.team-container:hover .team-icons{
+    visibility: visible;
+}
+.team-icons  a {
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(54, 118, 202, 0.61);
+    color: #fff;
+    margin-left: auto ;
+}
+.team-icons  a  i  {
+    line-height: 40px;
+}
+.team-container:hover .team_content{
+    color: #ffffff;
+}
+.insights{
+    margin-top: 200px;
+    text-align: center;
+}
+.insights-header{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    text-transform: capitalize;
+} 
+.line7{
+    width: 160px;
+    height: 5px;
+    background-color: rgba(2, 59, 134, 0.692);
+    margin: auto;
+    margin-top: 18px;
+    border: none; 
+}
+.insights-divs{
+    margin-top: 100px;
+    overflow: auto;
+    margin-left: 130px;
+}
+.div-content{
+    height: 490px;
+    width: 25%;
+    margin: 2%;
+    border-radius: 15px;
+    border: 1px solid rgba(2, 59, 134, 0.692);
+    float: left;
+    padding-top: 18px;
+    position: relative;
+}
+.div-content img{
+    height: 250px ;
+    width: 85%;
+    border-radius: 15px;
+}
+.insights-icons{
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+    
+}
+.insights-icons a i {
+    font-size: 18px;
+    color: rgba(2, 59, 134, 0.692);
+    background-color: transparent;
+}
+.insights-icons span{
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 13px;
+}
+.insights-h{
+    font-size: 19px;
+    margin: 15px 0px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.insights-p{
+    font-size: 15px;
+    margin: 23px 0px;
+    font-weight: bold;
+    color: #747474;
+    padding: 0px 3px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.insights-btn{
+    border: none;
+    background-color: transparent;
+    margin-top: 20px;
+}
+.insights-btn a{ 
+    color: rgb(0, 95, 219);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    font-size: 17px;
+    cursor: pointer;
+    z-index: 1;
+    text-decoration: none;
+}
+.div-content:after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    transition: 0.5s;
+    opacity: 0;
+    background-color: rgba(0, 67, 129, 0.384);
+    z-index: -1;
+    border-radius: 15px;
+}
+.div-content:hover:after{
+    height: 100%;
+    width: 100%;
+    opacity: 0.6;
+}
+.div-content:hover .insights-h{
+    color: #fff;
+}
+.footer{
+    background-color: rgba(1, 67, 128, 0.521);
+    height: 350px;
+    width: 100%;
+    margin-top: 100px;
+    text-align: center;
+    padding-top: 15px;
+}    
+.footer img{
+    height: 200px;
+    width: 22%;
+    margin: auto;
+    border-radius: 15px;
+}
+.footer-icons i{
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 49, 114);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-top: 19px;
+    margin-left: 5px;
+    padding-top: 10px;
+}
+.footer-p{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 5px;
+}
+.footer-icons i:hover{
+    background-color: rgb(18, 44, 78);
+}
+
+
